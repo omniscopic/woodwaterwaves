@@ -242,6 +242,16 @@
   .tl li:nth-child(3n+1){border-color:var(--sunset)}.tl li:nth-child(3n+2){border-color:var(--pine)}
   .tl .yr{display:block;font-family:var(--label);text-transform:uppercase;letter-spacing:.2em;font-size:12px;color:var(--rust);margin-bottom:4px}
   .tl .pl{font-family:var(--display);font-size:22px;line-height:1.2;color:var(--deep)}
+  .tl li.next{border-top-style:dashed}
+  .press{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,2vw,22px);margin-top:18px}
+  .pc{display:flex;flex-direction:column;background:var(--band);border-radius:6px;overflow:hidden;text-decoration:none;color:inherit;transition:transform .2s ease}
+  .pc:hover{transform:translateY(-3px)}
+  .pc img{width:100%;height:190px;object-fit:cover;object-position:top;background:#fff;border-bottom:3px solid var(--sunset);filter:none}
+  .pc .pt{font-family:var(--display);font-size:19px;line-height:1.2;color:var(--deep);padding:16px 18px 6px}
+  .pc .pd{font-style:italic;font-size:14.5px;line-height:1.45;color:var(--cap);padding:0 18px 10px}
+  .pc .pm{margin-top:auto;font-family:var(--label);text-transform:uppercase;letter-spacing:.14em;font-size:11px;color:var(--rust);padding:0 18px 18px}
+  @media (max-width:860px){.press{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media (max-width:440px){.press{grid-template-columns:1fr}}
   .close .mail{margin-top:22px;font-family:var(--display);font-size:clamp(20px,2.4vw,26px)}
   .close .mail a{color:var(--creamA);text-decoration:none;border-bottom:1px solid rgba(247,236,210,.4)}
 </style>
@@ -266,7 +276,7 @@
       <p class="lead">One local tree becomes a wooden surfboard, and the build becomes a conversation about where we come from.</p>
       <p>Every Artful Intelligence Residency is grounded in a hollow wooden surfboard build. Rich finds a local tree, mills it, and builds a board by hand, in the open, where people can watch the work happen and ask questions.</p>
       <p>Around the build, Rich offers public programs drawn from Oika, his framework for understanding our place in the story of the universe and life on Earth. Talks, walks, workshops and open shop hours invite people to explore deep history, their home habitat, and what it means to be an Earthling.</p>
-      <p>It is really about getting to know and appreciate the places we live by paying deep attention, establishing reciprocal relations, contemplating continuity, and exploring entanglements of nature, culture and place-based consciousness.</p>
+      <p>It is really about getting to know and appreciate the places we live by paying deep attention, establishing reciprocal relations, contemplating continuity, and exploring entanglements of nature, culture and consciousness.</p>
     </div>
     <figure>
       <button type="button" class="ph" data-full="img/richquiver.jpg" data-cap="Rich with his quiver of wooden surfboards." aria-label="Open photo: Rich with his quiver of wooden surfboards."><img src="img/richquiver.jpg" alt="Rich sitting on the grass beside a fan of six wooden surfboards"></button>
@@ -296,7 +306,7 @@
     <p class="eyebrow">The Build</p>
     <h2>Every board begins with a tree.</h2>
     <p class="note">Rich prefers to source wood from local trees. A board milled from a tree that grew nearby carries the story of that place, and people can see their own landscape in the grain. When no local tree is available, he can bring his own wood.</p>
-    <p class="note">The boards are hollow and built entirely by hand. No factory, no molds, no shortcuts. Just a design, a stack of wood, and a plane.</p>
+    <p class="note">The boards are hollow and built entirely by hand. No factory, no molds, no toxic chemicals, no shortcuts. Just a design, a stack of wood, and thoughtful craftsmanship.</p>
     <ol class="cards">
       <li><figure><button type="button" class="ph" data-full="img/milling-the-log.jpg" data-cap="One tree, one afternoon, and a mill small enough to carry to it." aria-label="Open photo: milling the log"><img src="img/milling-the-log-t.jpg" alt="Rich milling a log with a portable sawmill" loading="lazy"></button><figcaption><span class="step">Mill the tree</span></figcaption></figure></li>
       <li><figure><button type="button" class="ph" data-full="img/first-slabs.jpg" data-cap="Purple heartwood and cream sapwood, straight off the log." aria-label="Open photo: first slabs"><img src="img/first-slabs-t.jpg" alt="Freshly milled cedar slabs" loading="lazy"></button><figcaption><span class="step">Open the log</span></figcaption></figure></li>
@@ -328,6 +338,7 @@
       <li>Public talks and film screenings</li>
       <li>Field walks in the local landscape</li>
       <li>Workshops for young people and adults</li>
+      <li>Gallery shows and exhibitions</li>
       <li>A closing showing of the finished board</li>
     </ul>
   </div>
@@ -372,11 +383,20 @@
       <li><span class="yr">2008</span><span class="pl">United Kingdom</span></li>
       <li><span class="yr">2009</span><span class="pl">Wales</span></li>
       <li><span class="yr">2012</span><span class="pl">Melbourne, Australia</span></li>
+      <li><span class="yr">2015</span><span class="pl">Martha&rsquo;s Vineyard</span></li>
       <li><span class="yr">2015 &amp; 2016</span><span class="pl">Europe</span></li>
       <li><span class="yr">2019</span><span class="pl">Maine</span></li>
       <li><span class="yr">2021 &amp; 2026</span><span class="pl">Truro, Cape Cod</span></li>
       <li><span class="yr">2022 to 2026</span><span class="pl">Nantucket</span></li>
+      <li class="next"><span class="yr">Upcoming 2027</span><span class="pl">Duxbury, Massachusetts</span></li>
     </ol>
+    <p class="phases-label eyebrow">In the Press</p>
+    <div class="press">
+      <a class="pc" href="../uploads/A%20'Surfer's%20Guide%20to%20the%20Universe'_%20How%20a%20wood.pdf" target="_blank" rel="noopener"><img src="../uploads/Screenshot%202026-07-04%20at%203.24.03%20PM.jpg" alt="" loading="lazy"><span class="pt">A &lsquo;Surfer&rsquo;s Guide to the Universe&rsquo;</span><span class="pd">How a wooden surfboard can improve our cosmic relationships.</span><span class="pm">Feature &middot; Jack Shea &middot; 2015 &middot; PDF</span></a>
+      <a class="pc" href="../uploads/Rich%20Blundell%20Connects%20the%20Cosmos%20to%20Art%20on%20Ca.pdf" target="_blank" rel="noopener"><img src="../uploads/Screenshot%202026-07-04%20at%203.25.02%20PM.jpg" alt="" loading="lazy"><span class="pt">Connecting the Cosmos to Art</span><span class="pd">Exploring the natural history of surfboards on Cape Cod.</span><span class="pm">Profile &middot; Susannah Elisabeth Fulcher &middot; 2020 &middot; PDF</span></a>
+      <a class="pc" href="../uploads/StarBulletin.pdf" target="_blank" rel="noopener"><img src="../uploads/Screenshot%202026-07-04%20at%203.24.22%20PM.jpg" alt="" loading="lazy"><span class="pt">Wooden surfboard makers carve a niche</span><span class="pd">The wire story that carried hollow wooden boards to Honolulu.</span><span class="pm">Star-Bulletin &middot; Associated Press &middot; 2005 &middot; PDF</span></a>
+      <a class="pc" href="../uploads/Woodenboat.pdf" target="_blank" rel="noopener"><img src="../uploads/Screenshot%202026-07-04%20at%203.24.39%20PM.jpg" alt="" loading="lazy"><span class="pt">With the Grain</span><span class="pd">A glimpse into a tiny wooden-surfboard shop.</span><span class="pm">WoodenBoat &middot; Scheherazade Fowler &middot; PDF</span></a>
+    </div>
   </div>
 </section>
 
