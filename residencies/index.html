@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Artful Intelligence Residencies: a wooden surfboard built by hand from a local tree, with public programs on Oika, deep history and place. By Rich Blundell.">
+<meta property="og:title" content="Artful Intelligence Residencies">
+<meta property="og:description" content="A wooden surfboard, built by hand from a local tree, with public programs that explore deep history, place, and the intelligence of the living world.">
+<meta property="og:image" content="img/hero-board.jpg">
+<title>Artful Intelligence Residencies</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Bitter:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Oswald:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#F4E8D0; --band:#EFE0C4; --deep:#3A2818; --night:#2A1D12;
+    --text:#40301F; --text2:#5C462E; --cap:#7A6144;
+    --sunset:#C6592C; --rust:#A8431F; --sun:#DA8A34; --core:#E7B84D;
+    --mustard:#D2982E; --pine:#6E7A31;
+    --creamA:#F7ECD2; --creamB:#F1DBB0; --creamC:#EBC77A;
+    --display:'Yeseva One', Georgia, serif;
+    --body:'Bitter', Georgia, serif;
+    --label:'Oswald', 'Arial Narrow', sans-serif;
+    --photo:sepia(.2) saturate(.94) contrast(1.03);
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  [hidden]{display:none!important}
+  body{background:var(--cream);color:var(--text);font-family:var(--body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%;filter:var(--photo)}
+  a{color:var(--rust)}
+  a:focus-visible{outline:2px solid var(--sunset);outline-offset:3px}
+  .wrap{width:100%;max-width:1120px;margin-inline:auto;padding-inline:clamp(16px,4vw,40px)}
+  .eyebrow{font-family:var(--label);text-transform:uppercase;letter-spacing:.34em;font-size:13px;font-weight:500;color:var(--rust);margin:0 0 16px}
+  h1,h2,h3{font-family:var(--display);font-weight:400;color:var(--deep);text-wrap:balance;margin:0}
+  h2{font-size:clamp(28px,4vw,44px);line-height:1.12}
+  h3{font-size:22px;line-height:1.2}
+  p{margin:0}
+  .stripe{height:10px;background:repeating-linear-gradient(90deg,var(--sunset) 0 56px,var(--mustard) 56px 112px,var(--pine) 112px 168px,var(--deep) 168px 224px)}
+  section{padding-block:clamp(48px,6vw,84px)}
+
+  /* Hero */
+  .hero{position:relative;background:var(--night);color:var(--creamA);overflow:hidden}
+  .hero img{width:100%;height:auto;max-height:78vh;object-fit:cover;object-position:50% 50%}
+  .hero .fade{position:relative}
+  .hero .fade::after{content:"";position:absolute;left:0;right:0;bottom:0;height:35%;background:linear-gradient(180deg,rgba(42,29,18,0) 0%,var(--night) 100%)}
+  .hero .wrap{position:relative;z-index:1;margin-top:clamp(-90px,-6vw,-24px);padding-block:0 clamp(40px,5vw,64px)}
+  .hero .eyebrow{color:var(--creamC);text-shadow:0 1px 10px rgba(0,0,0,.45)}
+  .hero h1{color:var(--creamA);font-size:clamp(46px,8.4vw,112px);line-height:1;text-shadow:0 2px 30px rgba(0,0,0,.35)}
+  .hero .sub{text-shadow:0 1px 12px rgba(0,0,0,.4);font-style:italic;font-size:clamp(18px,2.2vw,24px);color:var(--creamB);max-width:34ch;margin-top:20px;line-height:1.45}
+
+  /* Intro */
+  .intro{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(28px,5vw,64px);align-items:center}
+  .lead{font-family:var(--display);font-size:clamp(24px,3vw,34px);line-height:1.3;color:var(--deep);margin-bottom:22px}
+  .intro .body p+p{margin-top:14px}
+  .intro .body p{color:var(--text2);max-width:60ch}
+  figure{margin:0}
+  figcaption{font-style:italic;font-size:14.5px;color:var(--cap);padding-top:10px;line-height:1.45}
+  .intro figure img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:3px}
+
+  /* Build */
+  .build{background:var(--deep);color:var(--creamB)}
+  .build .eyebrow{color:var(--creamC)}
+  .films{background:var(--deep);color:var(--creamB);padding-bottom:0}
+  .films .eyebrow{color:var(--creamC)}
+  .build h2{color:var(--creamA);max-width:22ch}
+  .build .note{color:var(--creamB);max-width:60ch;margin-top:14px;font-size:clamp(17px,1.6vw,19px)}
+  .build .cards{margin-top:clamp(24px,3vw,36px)}
+  .boardpics h2{margin-bottom:clamp(20px,3vw,32px)}
+  .boardpics h3{margin:clamp(36px,5vw,56px) 0 0}
+  .build .src{margin-top:10px;font-style:italic;font-size:14.5px;color:var(--creamC);opacity:.8}
+  .cards{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(10px,1.6vw,18px)}
+  .cards img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:3px}
+  .cards.tall img{aspect-ratio:3/4}
+  .cards.tall{grid-template-columns:repeat(3,1fr)}
+  .cards figcaption{color:var(--creamB);opacity:.92}
+  .cards figcaption{padding-top:8px}
+  .cards .step{display:block;font-family:var(--label);font-style:normal;text-transform:uppercase;letter-spacing:.22em;font-size:12px;color:var(--creamC);margin-bottom:4px}
+  @media (max-width:860px){.cards{grid-template-columns:repeat(3,1fr)}}
+  @media (max-width:600px){.cards,.cards.tall{grid-template-columns:repeat(2,1fr);gap:10px}.cards figcaption{font-size:13.5px}.cards .step{font-size:11px;letter-spacing:.16em}}
+
+  /* Clickable photos */
+  .ph{display:block;width:100%;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:inherit;cursor:zoom-in;border-radius:3px;overflow:hidden}
+  .ph img{transition:transform .5s ease}
+  .ph:hover img{transform:scale(1.03)}
+  .hero .ph,.scene .ph{border-radius:0}
+  .hero .ph:hover img,.scene .ph:hover img,.about .ph:hover img{transform:none}
+  .about .ph{border-radius:50%}
+  .ph:focus-visible{outline:2px solid var(--sunset);outline-offset:3px}
+  @media (prefers-reduced-motion:reduce){.ph img{transition:none}}
+
+  /* Home Habitat */
+  .home{padding-top:0}
+  .home .wrap{padding-top:clamp(40px,5vw,64px)}
+  .home h2{margin-bottom:10px}
+  .home .note{color:var(--text2);max-width:60ch;margin-bottom:26px}
+  .hgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:clamp(8px,1.4vw,14px)}
+  .hgrid .ph{aspect-ratio:1;background:var(--band)}
+  .hgrid img{width:100%;height:100%;object-fit:cover}
+  @media (max-width:600px){.hgrid{grid-template-columns:repeat(3,1fr)}}
+  @media (max-width:380px){.hgrid{grid-template-columns:repeat(2,1fr)}}
+
+  /* Concept notice */
+  .concept{background:var(--band);border-bottom:1px solid rgba(58,40,24,.12)}
+  .concept .wrap{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;padding-block:clamp(22px,3vw,30px)}
+  .concept .dot{width:16px;height:16px;border-radius:50%;margin-top:3px;background:radial-gradient(circle at 50% 45%,var(--core) 0%,var(--sun) 50%,var(--sunset) 100%)}
+  .concept .k{font-family:var(--label);text-transform:uppercase;letter-spacing:.24em;font-size:12px;color:var(--rust);margin-bottom:6px}
+  .concept p:not(.k){color:var(--text2);max-width:72ch;font-size:16px}
+  .partners .pnote{color:var(--text2);max-width:60ch;margin:-20px 0 30px}
+
+  /* Partners */
+  .partners{background:var(--band)}
+  .partners h2{margin-bottom:34px;max-width:22ch}
+  .plist{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(20px,3vw,36px)}
+  .partner{border-top:3px solid var(--deep);padding-top:16px}
+  .partner:nth-child(1){border-color:var(--sunset)}
+  .partner:nth-child(2){border-color:var(--mustard)}
+  .partner:nth-child(3){border-color:var(--pine)}
+  .partner .role{font-family:var(--label);text-transform:uppercase;letter-spacing:.24em;font-size:12px;color:var(--cap);margin-bottom:8px}
+  .partner h3{margin-bottom:10px}
+  .partner p{font-size:15.5px;color:var(--text2)}
+
+  /* Boards */
+  .boards{background:var(--deep);color:var(--creamB)}
+  .boards .eyebrow{color:var(--creamC)}
+  .boards h2{color:var(--creamA);margin-bottom:36px;max-width:20ch}
+  .blist{display:grid;grid-template-columns:repeat(2,1fr);gap:0 clamp(28px,5vw,64px)}
+  .board{display:grid;grid-template-columns:auto 1fr;gap:18px;padding-block:22px;border-top:1px solid rgba(241,219,176,.22)}
+  .board .dot{width:14px;height:14px;border-radius:50%;margin-top:9px;background:radial-gradient(circle at 50% 45%,var(--core) 0%,var(--sun) 50%,var(--sunset) 100%)}
+  .board h3{color:var(--creamA);margin-bottom:6px}
+  .board p{font-size:15.5px;color:var(--creamB);opacity:.92}
+  .board .tag{display:inline-block;margin-top:10px;font-family:var(--label);text-transform:uppercase;letter-spacing:.22em;font-size:11px;color:var(--creamC)}
+
+  /* Themes */
+  .themes{text-align:center;position:relative;overflow:hidden}
+  .sunDisc{width:96px;height:96px;border-radius:50%;margin:0 auto 26px;background:radial-gradient(circle at 50% 45%,var(--core) 0%,var(--sun) 50%,var(--sunset) 100%)}
+  .themes .eyebrow{padding-left:.34em}
+  .tline{font-family:var(--display);font-size:clamp(22px,3.1vw,36px);line-height:1.45;color:var(--deep);max-width:26ch;margin:0 auto}
+  .tline span{white-space:nowrap}
+  .tline i{font-style:normal;color:var(--sunset);padding-inline:.3em}
+  .motto{margin-top:26px;font-style:italic;color:var(--cap);font-size:17px}
+
+
+
+  /* Scene band */
+  .scene{position:relative;background:var(--night)}
+  .scene img{width:100%;height:clamp(260px,42vw,560px);object-fit:cover;object-position:50% 40%}
+  .scene figcaption{position:absolute;right:clamp(16px,4vw,40px);bottom:14px;padding:0;font-family:var(--label);font-style:normal;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--creamB);text-shadow:0 1px 8px rgba(0,0,0,.5)}
+
+  /* About */
+  .about{display:grid;grid-template-columns:280px 1fr;gap:clamp(24px,5vw,56px);align-items:center}
+  .about img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:50%}
+  .about p{color:var(--text2);max-width:62ch}
+  .about p+p{margin-top:12px}
+  .about h2{margin-bottom:16px}
+
+.playlist{list-style:none;margin:.65rem 0 0;padding:0;display:grid;grid-template-columns:repeat(6,1fr);gap:.6rem}
+.pl-item{display:block;border:0;opacity:.6;transition:opacity .15s ease}
+.pl-item:hover,.pl-item:focus-visible,.pl-item[aria-current="true"]{opacity:1}
+.playlist img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;filter:none}
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media (max-width:40rem){.playlist{grid-template-columns:repeat(3,1fr)}}
+.vframe{position:relative;aspect-ratio:16/9;background:var(--night);border-radius:3px;overflow:hidden}
+.vframe iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .film{margin-top:clamp(36px,5vw,56px)}
+  .film .frame{position:relative;aspect-ratio:16/9;background:var(--night);border-radius:3px;overflow:hidden}
+  .film iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .film figcaption{max-width:62ch}
+  .film figcaption b{font-family:var(--label);font-style:normal;font-weight:500;text-transform:uppercase;letter-spacing:.22em;font-size:12px;color:var(--rust);margin-right:.6em}
+
+  /* Close */
+  .close{background:var(--night);color:var(--creamB);text-align:center}
+  .close h2{color:var(--creamA);max-width:22ch;margin:0 auto 14px}
+  .close p{max-width:52ch;margin:0 auto}
+  .links{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 28px;margin-top:26px;font-family:var(--label);text-transform:uppercase;letter-spacing:.24em;font-size:13px}
+  .links a{color:var(--creamC);text-decoration:none;border-bottom:1px solid rgba(235,199,122,.5);padding-bottom:3px}
+  .links a:hover{color:var(--creamA)}
+
+  @media (max-width:860px){
+    .plist{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:720px){
+    .intro,.blist,.about{grid-template-columns:1fr}
+    .about img{max-width:220px}
+    .tline span{white-space:normal}
+  }
+  @media (max-width:440px){
+    .plist{grid-template-columns:1fr}
+  }
+  /* Status + shape */
+  .status{display:inline-block;margin-top:22px;font-family:var(--label);text-transform:uppercase;letter-spacing:.24em;font-size:12px;color:var(--creamA);border:1px solid rgba(247,236,210,.55);border-radius:999px;padding:6px 14px 6px calc(14px + .24em)}
+  .partner .role.maybe{color:var(--pine)}
+  .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(20px,3vw,36px);margin-top:30px}
+  .fact{padding-top:14px;border-top:1px solid rgba(58,40,24,.25)}
+  .fact .k{font-family:var(--label);text-transform:uppercase;letter-spacing:.24em;font-size:12px;color:var(--rust);margin-bottom:6px}
+  .fact .v{font-family:var(--display);font-size:clamp(24px,2.6vw,30px);line-height:1.15;color:var(--deep)}
+  .fact p{font-size:15.5px;color:var(--text2);margin-top:8px}
+  .fact .v,.phases .v{text-wrap:balance}
+  .shape .note{color:var(--text2);max-width:60ch;margin-top:12px}
+  .phases-label{margin:clamp(40px,5vw,56px) 0 0}
+  .phases{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;counter-reset:phase}
+  .phases li{position:relative;background:var(--band);border-radius:3px;border-top:3px solid var(--mustard);padding:16px 18px 18px 52px;counter-increment:phase}
+  .phases li::before{content:counter(phase);position:absolute;left:16px;top:16px;width:24px;height:24px;border-radius:50%;background:radial-gradient(circle at 50% 45%,var(--core) 0%,var(--sun) 50%,var(--sunset) 100%);color:var(--night);font-family:var(--label);font-size:12px;font-weight:500;display:grid;place-items:center}
+  .phases .k{font-family:var(--label);text-transform:uppercase;letter-spacing:.22em;font-size:12px;color:var(--rust);margin-bottom:4px}
+  .phases .v{font-family:var(--display);font-size:22px;line-height:1.2;color:var(--deep)}
+  .phases p{font-size:15.5px;color:var(--text2);margin-top:6px}
+  .phases li.flex{background:transparent;border:2px dashed rgba(122,97,68,.45);border-top:3px solid var(--pine)}
+  .phases li.flex .k{color:var(--pine)}
+  .phases li.end{background:var(--deep);border-top-color:var(--sunset)}
+  .phases li.end .k{color:var(--creamC)}
+  .phases li.end .v{color:var(--creamA)}
+  .phases li.end p{color:var(--creamB)}
+  @media (max-width:860px){.facts,.phases{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:440px){.facts,.phases{grid-template-columns:1fr}}
+  .lb{position:fixed;inset:0;z-index:50;background:#1A120B;display:grid;grid-template-rows:minmax(0,1fr) auto;padding:calc(env(safe-area-inset-top,0px) + 16px) 16px calc(env(safe-area-inset-bottom,0px) + 16px)}
+  .lb figure{display:flex;align-items:center;justify-content:center;min-height:0;height:100%;overflow:hidden;padding-inline:52px}
+  @media (max-width:600px){.lb figure{padding-inline:0}}
+  .lb figure img{max-width:100%;max-height:100%;object-fit:contain;border-radius:2px}
+  .lb .cap{color:var(--creamB);font-style:italic;text-align:center;max-width:60ch;margin:14px auto 0;font-size:16px;line-height:1.45}
+  .lb .ct{display:block;font-family:var(--label);font-style:normal;text-transform:uppercase;letter-spacing:.22em;font-size:11px;color:var(--creamC);margin-bottom:6px}
+  .lb button{position:absolute;background:rgba(247,236,210,.1);color:var(--creamA);border:1px solid rgba(247,236,210,.25);border-radius:50%;width:46px;height:46px;font-size:22px;line-height:1;cursor:pointer;display:grid;place-items:center}
+  .lb button:hover{background:rgba(247,236,210,.2)}
+  .lb .x{top:calc(env(safe-area-inset-top,0px) + 14px);right:14px}
+  .lb .prev{left:14px;top:50%;transform:translateY(-50%)}
+  .lb .next{right:14px;top:50%;transform:translateY(-50%)}
+  @media (max-width:600px){.lb .prev,.lb .next{top:auto;bottom:calc(env(safe-area-inset-bottom,0px) + 14px);transform:none}}
+  .lb button:focus-visible{outline:2px solid var(--sunset);outline-offset:3px}
+
+  .partners .pnote{margin:-14px 0 30px}
+  .plist.five{grid-template-columns:repeat(5,1fr)}
+  @media (max-width:1000px){.plist.five{grid-template-columns:repeat(3,1fr)}}
+  @media (max-width:600px){.plist.five{grid-template-columns:1fr}}
+  .partner:nth-child(4){border-color:var(--rust)}
+  .formats{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+  .formats li{background:var(--cream);border-radius:999px;padding:8px 18px;font-size:15.5px;color:var(--text2);border:1px solid rgba(58,40,24,.15)}
+  .build .note+.note{margin-top:12px}
+  .past h2{max-width:22ch;margin-bottom:12px}
+  .past .note{color:var(--text2);max-width:60ch;margin-bottom:34px}
+  .boardpics h2{color:var(--creamA)}
+  .films{padding-bottom:clamp(48px,6vw,84px)}
+  .tl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:clamp(14px,2vw,22px)}
+  .tl li{border-top:3px solid var(--mustard);padding-top:12px}
+  .tl li:nth-child(3n+1){border-color:var(--sunset)}.tl li:nth-child(3n+2){border-color:var(--pine)}
+  .tl .yr{display:block;font-family:var(--label);text-transform:uppercase;letter-spacing:.2em;font-size:12px;color:var(--rust);margin-bottom:4px}
+  .tl .pl{font-family:var(--display);font-size:22px;line-height:1.2;color:var(--deep)}
+  .close .mail{margin-top:22px;font-family:var(--display);font-size:clamp(20px,2.4vw,26px)}
+  .close .mail a{color:var(--creamA);text-decoration:none;border-bottom:1px solid rgba(247,236,210,.4)}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="fade"><button type="button" class="ph" data-full="img/hero-board.jpg" data-cap="Nine feet of cedar, under one arm." aria-label="Open photo: Nine feet of cedar, under one arm."><img src="img/hero-board.jpg" alt="A finished nine-foot hollow cedar surfboard, carried under one arm"></button></div>
+  <div class="wrap">
+    <p class="eyebrow">Rich Blundell &middot; Wooden Surfboards &middot; Oika</p>
+    <h1>Artful Intelligence Residencies</h1>
+    <p class="sub">A wooden surfboard, built by hand from a local tree, with public programs that explore deep history, place, and the intelligence of the living world.</p>
+    <div><span class="status">Now inviting host venues</span></div>
+  </div>
+</header>
+<div class="stripe" aria-hidden="true"></div>
+
+<section>
+  <div class="wrap intro">
+    <div class="body">
+      <p class="eyebrow">The Idea</p>
+      <p class="lead">One local tree becomes a wooden surfboard, and the build becomes a conversation about where we come from.</p>
+      <p>Every Artful Intelligence Residency is grounded in a hollow wooden surfboard build. Rich finds a local tree, mills it, and builds a board by hand, in the open, where people can watch the work happen and ask questions.</p>
+      <p>Around the build, Rich offers public programs drawn from Oika, his framework for understanding our place in the story of the universe and life on Earth. Talks, walks, workshops and open shop hours invite people to explore deep history, their home habitat, and what it means to be an Earthling.</p>
+      <p>It is really about getting to know and appreciate the places we live by paying deep attention, establishing reciprocal relations, contemplating continuity, and exploring entanglements of nature, culture and place-based consciousness.</p>
+    </div>
+    <figure>
+      <button type="button" class="ph" data-full="img/richquiver.jpg" data-cap="Rich with his quiver of wooden surfboards." aria-label="Open photo: Rich with his quiver of wooden surfboards."><img src="img/richquiver.jpg" alt="Rich sitting on the grass beside a fan of six wooden surfboards"></button>
+    </figure>
+  </div>
+</section>
+
+<section class="films" id="the-films">
+  <div class="wrap">
+    <div class="videos">
+      <p class="eyebrow">Wooden Surfboard Videos</p>
+      <div class="vframe">
+        <iframe name="airvid" src="https://www.youtube-nocookie.com/embed/qGKEyjHKRjo?list=PLelokelzf5vA&rel=0" title="Wooden Surfboard Videos playlist on YouTube" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      </div>
+      <ol class="playlist" aria-label="Videos in this playlist">
+        <li><a class="pl-item" aria-current="true" href="https://www.youtube-nocookie.com/embed/qGKEyjHKRjo?list=PLelokelzf5vA&rel=0&autoplay=1" target="airvid" data-id="qGKEyjHKRjo"><img src="https://i.ytimg.com/vi/qGKEyjHKRjo/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="sr-only">Perfecting the Hollow Wooden Surfboard Form</span></a></li>
+        <li><a class="pl-item" href="https://www.youtube-nocookie.com/embed/3fkcW-6Njjs?list=PLelokelzf5vA&rel=0&autoplay=1" target="airvid" data-id="3fkcW-6Njjs"><img src="https://i.ytimg.com/vi/3fkcW-6Njjs/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="sr-only">Every Tree Tells a Story</span></a></li>
+        <li><a class="pl-item" href="https://www.youtube-nocookie.com/embed/9oCCtz0nbLE?list=PLelokelzf5vA&rel=0&autoplay=1" target="airvid" data-id="9oCCtz0nbLE"><img src="https://i.ytimg.com/vi/9oCCtz0nbLE/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="sr-only">Pelagic Pulses</span></a></li>
+        <li><a class="pl-item" href="https://www.youtube-nocookie.com/embed/0vWpVSyRLoQ?list=PLelokelzf5vA&rel=0&autoplay=1" target="airvid" data-id="0vWpVSyRLoQ"><img src="https://i.ytimg.com/vi/0vWpVSyRLoQ/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="sr-only">An Earth Story</span></a></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="build" id="the-build" data-set="The Build">
+  <div class="wrap">
+    <p class="eyebrow">The Build</p>
+    <h2>Every board begins with a tree.</h2>
+    <p class="note">Rich prefers to source wood from local trees. A board milled from a tree that grew nearby carries the story of that place, and people can see their own landscape in the grain. When no local tree is available, he can bring his own wood.</p>
+    <p class="note">The boards are hollow and built entirely by hand. No factory, no molds, no shortcuts. Just a design, a stack of wood, and a plane.</p>
+    <ol class="cards">
+      <li><figure><button type="button" class="ph" data-full="img/milling-the-log.jpg" data-cap="One tree, one afternoon, and a mill small enough to carry to it." aria-label="Open photo: milling the log"><img src="img/milling-the-log-t.jpg" alt="Rich milling a log with a portable sawmill" loading="lazy"></button><figcaption><span class="step">Mill the tree</span></figcaption></figure></li>
+      <li><figure><button type="button" class="ph" data-full="img/first-slabs.jpg" data-cap="Purple heartwood and cream sapwood, straight off the log." aria-label="Open photo: first slabs"><img src="img/first-slabs-t.jpg" alt="Freshly milled cedar slabs" loading="lazy"></button><figcaption><span class="step">Open the log</span></figcaption></figure></li>
+      <li><figure><button type="button" class="ph" data-full="img/planing-strips.jpg" data-cap="Every strip gets a feathered edge by hand." aria-label="Open photo: planing strips"><img src="img/planing-strips-t.jpg" alt="Rich hand planing wooden strips" loading="lazy"></button><figcaption><span class="step">Plane by hand</span></figcaption></figure></li>
+      <li><figure><button type="button" class="ph" data-full="img/hull-on-the-bench.jpg" data-cap="The skeleton of the board, ribs down on the bottom plank." aria-label="Open photo: hull on the bench"><img src="img/hull-on-the-bench-t.jpg" alt="The internal rib frame of a hollow board on the bench" loading="lazy"></button><figcaption><span class="step">Frame the hull</span></figcaption></figure></li>
+      <li><figure><button type="button" class="ph" data-full="img/sunburst-wings.jpg" data-cap="Sunburst cedar. Red heartwood and white, laid up ray by ray." aria-label="Open photo: sunburst fins"><img src="img/sunburst-wings-t.jpg" alt="Sunburst pattern fins in red and white cedar" loading="lazy"></button><figcaption><span class="step">Lay up the fins</span></figcaption></figure></li>
+      <li><figure><button type="button" class="ph" data-full="img/shaping-the-rails.jpg" data-cap="Rails get worked outside, where the dust has somewhere to go." aria-label="Open photo: shaping the rails"><img src="img/shaping-the-rails-t.jpg" alt="Shaping the rails of a wooden board outdoors" loading="lazy"></button><figcaption><span class="step">Shape the rails</span></figcaption></figure></li>
+      <li><figure><button type="button" class="ph" data-full="img/sanding-block.jpg" data-cap="A straight-edged sanding block and hours of sanding." aria-label="Open photo: sanding"><img src="img/sanding-block-t.jpg" alt="Sanding the deck of a wooden board" loading="lazy"></button><figcaption><span class="step">Sand it fair</span></figcaption></figure></li>
+      <li><figure><button type="button" class="ph" data-full="img/finished-at-the-shack.jpg" data-cap="Finished. Nine feet of hollow cedar." aria-label="Open photo: finished board"><img src="img/finished-at-the-shack-t.jpg" alt="A finished cedar surfboard standing at a shingled shack door" loading="lazy"></button><figcaption><span class="step">Finished</span></figcaption></figure></li>
+    </ol>
+  </div>
+</section>
+
+<section class="partners" id="programs">
+  <div class="wrap">
+    <p class="eyebrow">Public Engagement</p>
+    <h2>The build opens the door. The programs go deeper.</h2>
+    <p class="pnote">The surfboard project offers an attractive and tangible project and invites in a diversity of participants. Whether it's the surfing or the sourcing of the wood, these activities call for deeper communion with place. Each residency includes public programs that explore the themes and ideas of Rich's work, shaped with each venue to fit its people and place.</p>
+    <div class="plist five">
+      <div class="partner"><p class="role">Framework</p><h3>Oika</h3><p>A way of seeing ourselves as part of the living Earth, grounded in three principles: continuity, relationality and entanglement.</p></div>
+      <div class="partner"><p class="role">Story</p><h3>Deep History</h3><p>The story of the universe, life and people, from stardust to us, told so it lands close to home.</p></div>
+      <div class="partner"><p class="role">Place</p><h3>Place-Based Appreciation</h3><p>Getting to know the trees, waters and creatures of a home habitat, and why that belonging matters.</p></div>
+      <div class="partner"><p class="role">Idea</p><h3>Earthling Theory</h3><p>Human intelligence is an offspring of ecological intelligence, learned through direct contact with habitat.</p></div>
+      <div class="partner"><p class="role">Practice</p><h3>Artful Intelligence</h3><p>Craft as a way of knowing. Patience, attention and making things by hand, in conversation with the living world.</p></div>
+    </div>
+    <p class="phases-label eyebrow">What it could include</p>
+    <ul class="formats">
+      <li>Open shop hours during the build</li>
+      <li>Public talks and film screenings</li>
+      <li>Field walks in the local landscape</li>
+      <li>Workshops for young people and adults</li>
+      <li>A closing showing of the finished board</li>
+    </ul>
+  </div>
+</section>
+
+<section class="shape">
+  <div class="wrap">
+    <p class="eyebrow">How It Works</p>
+    <h2>Simple to host, and flexible to fit.</h2>
+    <div class="facts">
+      <div class="fact"><p class="k">How long</p><p class="v">About one month</p><p>Longer or shorter, depending on the venue and the season.</p></div>
+      <div class="fact"><p class="k">Living and working</p><p class="v">Fully self-contained</p><p>Rich can also live and work on site if housing and a workspace are available and preferred.</p></div>
+      <div class="fact"><p class="k">Wood</p><p class="v">Local trees first</p><p>Local wood carries the story of the place. Rich can also bring his own.</p></div>
+      <div class="fact"><p class="k">Programs</p><p class="v">Made for each place</p><p>Talks, walks and workshops shaped with the venue, for its people.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="build boardpics" id="the-boards" data-set="The Boards">
+  <div class="wrap">
+    <p class="eyebrow">The Boards</p>
+    <h2>Finished, on the wall, and in the water.</h2>
+    <ol class="cards">
+      <li><figure><button type="button" class="ph" data-full="img/finished-sunburst-fins.jpg" data-cap="The bottom, with its sunburst fins."><img src="img/finished-sunburst-fins-t.jpg" alt="The bottom of a cedar board with sunburst fins" loading="lazy"></button></figure></li>
+      <li><figure><button type="button" class="ph" data-full="img/boards-on-wall.jpg" data-cap="Three boards hung on a gallery wall."><img src="img/boards-on-wall-t.jpg" alt="Three wooden boards hung on a white wall" loading="lazy"></button></figure></li>
+      <li><figure><button type="button" class="ph" data-full="img/stand-in-gallery.jpg" data-cap="In a gallery the board stands at eye level, where people can walk right up to it."><img src="img/stand-in-gallery-t.jpg" alt="A visitor looking at a wooden board on a stand in a gallery" loading="lazy"></button></figure></li>
+      <li><figure><button type="button" class="ph" data-full="img/stand-with-signage.jpg" data-cap="Custom signage on matching stands, so the story stands right beside the board."><img src="img/stand-with-signage-t.jpg" alt="A board on a stand beside a sign" loading="lazy"></button></figure></li>
+      <li><figure><button type="button" class="ph" data-full="img/three-boards-at-the-barn.jpg" data-cap="Three boards, three textures: bark, cedar, and shingle."><img src="img/three-boards-at-the-barn-t.jpg" alt="Rich with three boards at a barn door" loading="lazy"></button></figure></li>
+      <li><figure><button type="button" class="ph" data-full="img/surf-barrel.jpg" data-cap="An earlier wooden board, in the water."><img src="img/surf-barrel-t.jpg" alt="Rich surfing a wooden board in a barreling wave" loading="lazy"></button></figure></li>
+      <li><figure><button type="button" class="ph" data-full="img/surf-nose-2.jpg" data-cap="Wood deck, green water."><img src="img/surf-nose-2-t.jpg" alt="View from the nose of a wooden board on a wave" loading="lazy"></button></figure></li>
+      <li><figure><button type="button" class="ph" data-full="img/hero-board.jpg" data-cap="Nine feet of cedar, under one arm."><img src="img/hero-board-t.jpg" alt="A finished cedar board under one arm" loading="lazy"></button></figure></li>
+    </ol>
+  </div>
+</section>
+
+<section class="past">
+  <div class="wrap">
+    <p class="eyebrow">Previous Residencies</p>
+    <h2>Programs that have worked, in many places.</h2>
+    <p class="note">Rich has been building hollow wooden surfboards for twenty years. His designs and build methods are used all over the world. Residencies across three continents show the model in action.</p>
+    <ol class="tl">
+      <li><span class="yr">2008</span><span class="pl">United Kingdom</span></li>
+      <li><span class="yr">2009</span><span class="pl">Wales</span></li>
+      <li><span class="yr">2012</span><span class="pl">Melbourne, Australia</span></li>
+      <li><span class="yr">2015 &amp; 2016</span><span class="pl">Europe</span></li>
+      <li><span class="yr">2019</span><span class="pl">Maine</span></li>
+      <li><span class="yr">2021 &amp; 2026</span><span class="pl">Truro, Cape Cod</span></li>
+      <li><span class="yr">2022 to 2026</span><span class="pl">Nantucket</span></li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap about">
+    <figure><button type="button" class="ph" data-full="img/portrait.jpg" data-cap="Rich Blundell." aria-label="Open photo: Rich Blundell"><img src="img/portrait.jpg" alt="Portrait of Rich Blundell in his shop"></button></figure>
+    <div>
+      <p class="eyebrow">The Builder</p>
+      <h2>Rich Blundell</h2>
+      <p>Rich is an ecologist, natural historian, and scientist-in-residence at the Maria Mitchell Association on Nantucket. He completed his doctorate in Big History under David Christian at Macquarie University.</p>
+      <p>He grew up in the bays, wetlands and coastal habitats of Cape Cod and the Islands. He has spent three decades bringing together deep history, process philosophy and direct experience of nature into Oika, and twenty years building hollow wooden surfboards.</p>
+    </div>
+  </div>
+</section>
+
+<section class="close">
+  <div class="wrap">
+    <p class="eyebrow" style="color:var(--creamC)">Host a Residency</p>
+    <h2>Let's bring one to your place.</h2>
+    <p>Rich is planning Artful Intelligence Residencies for the coming months. Let's talk about your venue, your trees, and your people.</p>
+    <p class="mail"><a href="mailto:omniscopic@gmail.com">omniscopic@gmail.com</a></p>
+    <div class="links">
+      <a href="https://www.richblundell.com" target="_blank" rel="noopener">richblundell.com</a>
+      <a href="https://omniscopic.github.io/woodwaterwaves/" target="_blank" rel="noopener">Wood, Water &amp; Waves</a>
+      <a href="https://www.youtube.com/@RichBlundell" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://beautifulfutureslab.substack.com/" target="_blank" rel="noopener">Substack</a>
+    </div>
+  </div>
+</section>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <figure><img id="lbimg" alt=""></figure>
+  <p class="cap"><span class="ct" id="lbct"></span><span id="lbcap"></span></p>
+  <button type="button" class="x" id="lbx" aria-label="Close">&times;</button>
+  <button type="button" class="prev" id="lbp" aria-label="Previous photo">&#8249;</button>
+  <button type="button" class="next" id="lbn" aria-label="Next photo">&#8250;</button>
+</div>
+<script>
+(function(){
+  var lb=document.getElementById('lb'),img=document.getElementById('lbimg'),cap=document.getElementById('lbcap'),
+      ct=document.getElementById('lbct'),prev=document.getElementById('lbp'),next=document.getElementById('lbn'),
+      cur=0,list=[],name='',opener=null;
+  function show(i){cur=(i+list.length)%list.length;var b=list[cur];
+    img.src=b.dataset.full;img.alt=b.dataset.cap;cap.textContent=b.dataset.cap;
+    ct.textContent=list.length>1?name+' \u00b7 '+(cur+1)+' of '+list.length:'';
+    if(list.length>1){new Image().src=list[(cur+1)%list.length].dataset.full}}
+  function open(b){var set=b.closest('[data-set]');opener=b;
+    list=set?Array.prototype.slice.call(set.querySelectorAll('.ph')):[b];name=set?set.dataset.set:'';
+    prev.hidden=next.hidden=list.length<2;
+    lb.hidden=false;document.body.style.overflow='hidden';show(list.indexOf(b));document.getElementById('lbx').focus()}
+  function close(){lb.hidden=true;document.body.style.overflow='';img.removeAttribute('src');if(opener)opener.focus()}
+  document.addEventListener('click',function(e){var b=e.target.closest('.ph');if(b)open(b)});
+  document.getElementById('lbx').onclick=close;
+  prev.onclick=function(){show(cur-1)};
+  next.onclick=function(){show(cur+1)};
+  lb.addEventListener('click',function(e){if(e.target===lb||e.target.tagName==='FIGURE')close()});
+  document.addEventListener('keydown',function(e){if(lb.hidden)return;
+    if(e.key==='Escape')close();else if(list.length>1&&e.key==='ArrowLeft')show(cur-1);else if(list.length>1&&e.key==='ArrowRight')show(cur+1)});
+  var x0=null;lb.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+  lb.addEventListener('touchend',function(e){if(x0===null||list.length<2)return;var dx=e.changedTouches[0].clientX-x0;
+    if(Math.abs(dx)>50)show(cur+(dx<0?1:-1));x0=null});
+})();
+</script>
+<script>
+(function(){var it=document.querySelectorAll('.pl-item');it.forEach(function(el){el.addEventListener('click',function(){it.forEach(function(x){x.removeAttribute('aria-current')});el.setAttribute('aria-current','true');});});})();
+</script>
+</body>
+</html>
